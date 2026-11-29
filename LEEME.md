@@ -9,7 +9,7 @@ Estructura para reutilizar un mismo panel con varios candidatos.
 
 ## Supabase
 - Usuarios y roles: `panel_usuarios` (columna `panel` = id del candidato).
-- Claves de datos permitidas por panel: `panel_claves` (panel, clave).
+- Claves de datos permitidas por panel: `panel_claves` (panel, clave). El radar regional usa el prefijo `radar:` (ej. `radar:nayarit`) para poder compartirse entre paneles.
 - Claves protegidas (solo con sesión): `panel_protegidos`.
 - Puerta de datos: `panel_datos(token, función, argumentos)`.
 
@@ -17,7 +17,7 @@ Estructura para reutilizar un mismo panel con varios candidatos.
 | id | Cargo | Estado |
 |---|---|---|
 | gustavo-ayon | Gubernatura de Nayarit 2027 (MC) | En operación |
-| estefania-carrillo | Presidencia municipal de Compostela 2027 | Por construir |
+| estefania-carrillo | Presidencia municipal de Compostela 2027 (MC) | En construcción: ficha, foto, monitoreo (slug est-452487a5) y búsqueda web listos; falta territorio municipal |
 
 ## Pendiente de convertir en módulos por candidato
 Territorio (zonas, municipios, secciones, lista nominal), dossier de Escucha territorial, rivales y encuestas, medios aliados, criterio del Radar narrativo y menciones del candidato.
