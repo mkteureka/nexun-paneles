@@ -153,7 +153,8 @@ begin
   u:=nx_sesion(p_token);
   if u.id is null then return jsonb_build_object('nx_error','sesion'); end if;
   if not (permisos->u.rol) ? p_fn then return jsonb_build_object('nx_error','permiso'); end if;
-  k:=coalesce(p_args->>'p_slug',p_args->>'p_cliente',p_args->>'p_proyecto');
+  -- el radar es regional y puede compartirse entre paneles: su clave lleva el prefijo «radar:»
+  k:=case when p_fn='get_radar_reciente' then 'radar:'||(p_args->>'p_proyecto') else coalesce(p_args->>'p_slug',p_args->>'p_cliente') end;
   if k is null or not exists(select 1 from panel_claves where panel=u.panel and clave=k) then return jsonb_build_object('nx_error','permiso'); end if;
   perform set_config('nx.ok','1',true);
   lim:=coalesce((p_args->>'limit')::int,100000); off:=coalesce((p_args->>'offset')::int,0);
