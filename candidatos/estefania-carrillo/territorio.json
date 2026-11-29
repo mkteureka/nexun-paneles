@@ -1,0 +1,574 @@
+{
+ "municipio": "Compostela",
+ "lista_nominal_vigente": 65167,
+ "lista_nominal_fuente": "INE/DERFE, corte abril 2026 (dato del panel)",
+ "lista_nominal_enero_2026": 63434,
+ "secciones_total": 71,
+ "ln_suma_secciones": 61882,
+ "nota_secciones": "Secciones 0124 a 0195; la 0183 no existe en el corte. LN por sección del corte usado en el panel de Gustavo.",
+ "zonas": [
+  {
+   "id": 1,
+   "nombre": "Cabecera de Compostela",
+   "secciones": [
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138
+   ],
+   "ln_secciones": 17568,
+   "pct": 28.4
+  },
+  {
+   "id": 2,
+   "nombre": "Sierra y valle de Compostela",
+   "secciones": [
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147
+   ],
+   "ln_secciones": 4554,
+   "pct": 7.4
+  },
+  {
+   "id": 3,
+   "nombre": "Zacualpan y valle",
+   "secciones": [
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157
+   ],
+   "ln_secciones": 6870,
+   "pct": 11.1
+  },
+  {
+   "id": 4,
+   "nombre": "Las Varas",
+   "secciones": [
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169
+   ],
+   "ln_secciones": 12048,
+   "pct": 19.5
+  },
+  {
+   "id": 5,
+   "nombre": "Costa norte y zona rural",
+   "secciones": [
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182
+   ],
+   "ln_secciones": 6978,
+   "pct": 11.3
+  },
+  {
+   "id": 6,
+   "nombre": "Costa de Jaltemba",
+   "secciones": [
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195
+   ],
+   "ln_secciones": 13864,
+   "pct": 22.4
+  }
+ ],
+ "secciones": [
+  {
+   "s": 124,
+   "ln": 1275,
+   "localidad": "Compostela (cabecera)"
+  },
+  {
+   "s": 125,
+   "ln": 1193,
+   "localidad": "Compostela (cabecera)"
+  },
+  {
+   "s": 126,
+   "ln": 1958,
+   "localidad": "Compostela (cabecera)"
+  },
+  {
+   "s": 127,
+   "ln": 728,
+   "localidad": "Compostela (cabecera)"
+  },
+  {
+   "s": 128,
+   "ln": 889,
+   "localidad": "Compostela (cabecera)"
+  },
+  {
+   "s": 129,
+   "ln": 1239,
+   "localidad": "Compostela (cabecera)"
+  },
+  {
+   "s": 130,
+   "ln": 691,
+   "localidad": "Compostela (cabecera)"
+  },
+  {
+   "s": 131,
+   "ln": 578,
+   "localidad": "Compostela (cabecera)"
+  },
+  {
+   "s": 132,
+   "ln": 2094,
+   "localidad": "Compostela (cabecera)"
+  },
+  {
+   "s": 133,
+   "ln": 1910,
+   "localidad": "Compostela (cabecera)"
+  },
+  {
+   "s": 134,
+   "ln": 923,
+   "localidad": "Compostela (cabecera)"
+  },
+  {
+   "s": 135,
+   "ln": 885,
+   "localidad": "Compostela (cabecera)"
+  },
+  {
+   "s": 136,
+   "ln": 664,
+   "localidad": "Compostela (cabecera)"
+  },
+  {
+   "s": 137,
+   "ln": 1726,
+   "localidad": "Compostela (cabecera)"
+  },
+  {
+   "s": 138,
+   "ln": 815,
+   "localidad": "Compostela (cabecera)"
+  },
+  {
+   "s": 139,
+   "ln": 737,
+   "localidad": "Otates y Cantarranas"
+  },
+  {
+   "s": 140,
+   "ln": 477,
+   "localidad": "Cumbres de Huicicila"
+  },
+  {
+   "s": 141,
+   "ln": 688,
+   "localidad": "Miravalles"
+  },
+  {
+   "s": 142,
+   "ln": 120,
+   "localidad": "El Refilión"
+  },
+  {
+   "s": 143,
+   "ln": 402,
+   "localidad": "Tepiqueños"
+  },
+  {
+   "s": 144,
+   "ln": 674,
+   "localidad": "Ixtapa de la Concepción"
+  },
+  {
+   "s": 145,
+   "ln": 773,
+   "localidad": "Ixtapa de la Concepción"
+  },
+  {
+   "s": 146,
+   "ln": 277,
+   "localidad": "Coastecomatillo"
+  },
+  {
+   "s": 147,
+   "ln": 406,
+   "localidad": "El Paranal"
+  },
+  {
+   "s": 148,
+   "ln": 736,
+   "localidad": "Zacualpan"
+  },
+  {
+   "s": 149,
+   "ln": 608,
+   "localidad": "Zacualpan"
+  },
+  {
+   "s": 150,
+   "ln": 620,
+   "localidad": "Zacualpan"
+  },
+  {
+   "s": 151,
+   "ln": 1298,
+   "localidad": "Zacualpan"
+  },
+  {
+   "s": 152,
+   "ln": 1050,
+   "localidad": "Zacualpan"
+  },
+  {
+   "s": 153,
+   "ln": 266,
+   "localidad": "Paso de Mesillas"
+  },
+  {
+   "s": 154,
+   "ln": 509,
+   "localidad": "Paso de las Palmas"
+  },
+  {
+   "s": 155,
+   "ln": 559,
+   "localidad": "Juan Escutia"
+  },
+  {
+   "s": 156,
+   "ln": 461,
+   "localidad": "Juan Escutia"
+  },
+  {
+   "s": 157,
+   "ln": 763,
+   "localidad": "Las Piedras"
+  },
+  {
+   "s": 158,
+   "ln": 1211,
+   "localidad": "Las Varas"
+  },
+  {
+   "s": 159,
+   "ln": 1024,
+   "localidad": "Las Varas"
+  },
+  {
+   "s": 160,
+   "ln": 721,
+   "localidad": "Las Varas"
+  },
+  {
+   "s": 161,
+   "ln": 1120,
+   "localidad": "Las Varas"
+  },
+  {
+   "s": 162,
+   "ln": 578,
+   "localidad": "Las Varas"
+  },
+  {
+   "s": 163,
+   "ln": 1140,
+   "localidad": "Las Varas"
+  },
+  {
+   "s": 164,
+   "ln": 890,
+   "localidad": "Las Varas"
+  },
+  {
+   "s": 165,
+   "ln": 722,
+   "localidad": "Las Varas"
+  },
+  {
+   "s": 166,
+   "ln": 1001,
+   "localidad": "Las Varas"
+  },
+  {
+   "s": 167,
+   "ln": 1369,
+   "localidad": "Las Varas"
+  },
+  {
+   "s": 168,
+   "ln": 1402,
+   "localidad": "Las Varas"
+  },
+  {
+   "s": 169,
+   "ln": 870,
+   "localidad": "Las Varas"
+  },
+  {
+   "s": 170,
+   "ln": 341,
+   "localidad": "Chacala"
+  },
+  {
+   "s": 171,
+   "ln": 1068,
+   "localidad": "Mazatán"
+  },
+  {
+   "s": 172,
+   "ln": 133,
+   "localidad": "El Divisadero"
+  },
+  {
+   "s": 173,
+   "ln": 1042,
+   "localidad": "El Capomo"
+  },
+  {
+   "s": 174,
+   "ln": 115,
+   "localidad": "Mamey Grande de Arriba"
+  },
+  {
+   "s": 175,
+   "ln": 502,
+   "localidad": "Felipe Carrillo Puerto"
+  },
+  {
+   "s": 176,
+   "ln": 595,
+   "localidad": "Felipe Carrillo Puerto"
+  },
+  {
+   "s": 177,
+   "ln": 899,
+   "localidad": "Zapotán"
+  },
+  {
+   "s": 178,
+   "ln": 398,
+   "localidad": "Altavista"
+  },
+  {
+   "s": 179,
+   "ln": 567,
+   "localidad": "Puerta de la Lima"
+  },
+  {
+   "s": 180,
+   "ln": 811,
+   "localidad": "Lima de Abajo"
+  },
+  {
+   "s": 181,
+   "ln": 300,
+   "localidad": "Bella Unión"
+  },
+  {
+   "s": 182,
+   "ln": 207,
+   "localidad": "El Tonino"
+  },
+  {
+   "s": 184,
+   "ln": 1891,
+   "localidad": "La Peñita de Jaltemba"
+  },
+  {
+   "s": 185,
+   "ln": 1842,
+   "localidad": "La Peñita de Jaltemba"
+  },
+  {
+   "s": 186,
+   "ln": 649,
+   "localidad": "La Peñita de Jaltemba"
+  },
+  {
+   "s": 187,
+   "ln": 636,
+   "localidad": "La Peñita de Jaltemba"
+  },
+  {
+   "s": 188,
+   "ln": 1078,
+   "localidad": "La Peñita de Jaltemba"
+  },
+  {
+   "s": 189,
+   "ln": 1349,
+   "localidad": "La Peñita de Jaltemba"
+  },
+  {
+   "s": 190,
+   "ln": 3379,
+   "localidad": "Rincón de Guayabitos"
+  },
+  {
+   "s": 191,
+   "ln": 188,
+   "localidad": "Nuevo Ixtlán"
+  },
+  {
+   "s": 192,
+   "ln": 1613,
+   "localidad": "El Monteón"
+  },
+  {
+   "s": 193,
+   "ln": 343,
+   "localidad": "Chulavista"
+  },
+  {
+   "s": 194,
+   "ln": 398,
+   "localidad": "Villa Morelos"
+  },
+  {
+   "s": 195,
+   "ln": 498,
+   "localidad": "Úrsulo Galván"
+  }
+ ],
+ "demarcaciones_2024": [
+  {
+   "d": 1,
+   "ln": 7133,
+   "secciones": 6
+  },
+  {
+   "d": 2,
+   "ln": 7567,
+   "secciones": 7
+  },
+  {
+   "d": 3,
+   "ln": 8101,
+   "secciones": 12
+  },
+  {
+   "d": 4,
+   "ln": 7096,
+   "secciones": 10
+  },
+  {
+   "d": 5,
+   "ln": 6769,
+   "secciones": 9
+  },
+  {
+   "d": 6,
+   "ln": 6822,
+   "secciones": 8
+  },
+  {
+   "d": 7,
+   "ln": 6114,
+   "secciones": 4
+  },
+  {
+   "d": 8,
+   "ln": 6857,
+   "secciones": 6
+  },
+  {
+   "d": 9,
+   "ln": 6665,
+   "secciones": 10
+  }
+ ],
+ "resultado_2024": {
+  "ganador": "Gustavo Ayón (Morena-PVEM-PT-FxM)",
+  "votos": 16228,
+  "votos_totales": 28912,
+  "pct": 56.1,
+  "segundo": "Rosa Mirna Mora Romano (PAN-PRI-PRD)",
+  "pct_segundo": 22.7
+ },
+ "calendario": {
+  "precampana": [
+   "2027-01-24",
+   "2027-02-12"
+  ],
+  "campana": [
+   "2027-05-04",
+   "2027-06-02"
+  ],
+  "jornada": "2027-06-06",
+  "toma_posesion": "2027-09-17"
+ },
+ "rivales_mencionados": [
+  {
+   "nombre": "Denisse Alhelí Aguilar Ceja",
+   "partido": "PVEM",
+   "cargo": "Síndica municipal de Compostela",
+   "nota": "Presentada como aspirante en asamblea con Jasmine Bugarín (21 nov 2026)"
+  },
+  {
+   "nombre": "Rosa Mirna Mora Romano",
+   "partido": "PAN-PRI-PRD (2024)",
+   "cargo": "Excandidata 2024, exdiputada local",
+   "nota": "Segundo lugar en 2024 con 22.7%; sin confirmación de aspiración para 2027"
+  },
+  {
+   "nombre": "Romina Chang Aguilar",
+   "partido": "Morena",
+   "cargo": "Expresidenta municipal 2021-2024",
+   "nota": "Originaria de Las Varas; sin confirmación de aspiración para 2027"
+  }
+ ]
+}
