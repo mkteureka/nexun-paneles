@@ -708,7 +708,7 @@ body.nx-locked #nxLogin{display:flex}
       <div class="rs-av sb-av"></div>
       <div style="min-width:0">
         <div class="sb-nm">{{NOMBRE}}</div>
-        <div class="sb-su">Gubernatura Nayarit 2027</div>
+        <div class="sb-su">{{SUBTITULO}}</div>
       </div>
     </div>
     <div class="sb-chips">
@@ -763,7 +763,7 @@ body.nx-locked #nxLogin{display:flex}
   </div>
 
   <div class="sb-footer">
-    <div class="sb-ft">Cuarto de guerra · Nayarit</div>
+    <div class="sb-ft">{{PIE}}</div>
     <div class="sb-brand"><span>Plataforma de inteligencia</span><b>NEXUN<i></i></b></div>
   </div>
 </div>
@@ -1020,7 +1020,7 @@ body.nx-locked #nxLogin{display:flex}
     <div class="rs-av"></div>
     <div style="flex:1">
       <div style="font-family:var(--disp);font-weight:800;font-size:20px;color:var(--txt)">{{NOMBRE}}</div>
-      <div style="font-size:12px;color:var(--txt-faint);margin:3px 0 9px">Medios Digitales · pauta en la red de páginas · Nayarit</div>
+      <div style="font-size:12px;color:var(--txt-faint);margin:3px 0 9px">Medios Digitales · pauta en la red de páginas · {{TERRITORIO}}</div>
       <div style="display:flex;gap:7px;flex-wrap:wrap"><span style="font-size:11px;background:#EAF3FB;color:#0D71BB;padding:3px 12px;border-radius:20px;font-weight:700">Nayarit</span><span style="font-size:11px;background:#EAF3FB;color:#0D71BB;padding:3px 12px;border-radius:20px;font-weight:700">{{ETIQUETA}}</span><span id="ecoActivas" style="font-size:11px;background:#ECFDF3;color:#15803D;padding:3px 12px;border-radius:20px;font-weight:700">● — pautas activas</span></div>
     </div>
   </div>
@@ -1145,7 +1145,7 @@ body.nx-locked #nxLogin{display:flex}
 
 <!-- ===== T5: RADAR NARRATIVO ===== -->
 <div id="t5" class="pnl">
-  <div class="card" style="display:flex;align-items:center;gap:16px;margin-bottom:14px"><div style="width:62px;height:62px;border-radius:14px;flex:none;background:linear-gradient(135deg,#0D71BB,#0B2A45);display:flex;align-items:center;justify-content:center;font-size:27px;box-shadow:0 6px 16px rgba(13,113,187,.25)">📡</div><div style="flex:1"><div style="font-family:var(--disp);font-weight:800;font-size:20px;color:var(--txt)">Radar narrativo</div><div style="font-size:12px;color:var(--txt-faint);margin:3px 0 0">Qué se habla en cada zona de Nayarit y qué le conviene a {{NOMBRE}} según su puesto</div></div></div>
+  <div class="card" style="display:flex;align-items:center;gap:16px;margin-bottom:14px"><div style="width:62px;height:62px;border-radius:14px;flex:none;background:linear-gradient(135deg,#0D71BB,#0B2A45);display:flex;align-items:center;justify-content:center;font-size:27px;box-shadow:0 6px 16px rgba(13,113,187,.25)">📡</div><div style="flex:1"><div style="font-family:var(--disp);font-weight:800;font-size:20px;color:var(--txt)">Radar narrativo</div><div style="font-size:12px;color:var(--txt-faint);margin:3px 0 0">Qué se habla en cada zona de {{TERRITORIO}} y qué le conviene a {{NOMBRE}} según su puesto</div></div></div>
 
   <div style="display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin-bottom:12px">
     <span style="font-size:12px;font-weight:700;color:#475569">Periodo:</span>
@@ -1183,7 +1183,7 @@ body.nx-locked #nxLogin{display:flex}
   <div class="card" style="display:flex;align-items:center;gap:16px;margin-bottom:14px">
     <div class="rs-av"></div>
     <div style="flex:1"><div style="font-family:var(--disp);font-weight:800;font-size:20px;color:var(--txt)">{{NOMBRE}}</div>
-      <div style="font-size:12px;color:var(--txt-faint);margin:3px 0 9px">Radar de Rivales · Gubernatura Nayarit 2027</div>
+      <div style="font-size:12px;color:var(--txt-faint);margin:3px 0 9px">Radar de Rivales · {{ELECCION}}</div>
       <div style="display:flex;gap:7px;flex-wrap:wrap"><span style="font-size:11px;background:#EAF3FB;color:#0D71BB;padding:3px 12px;border-radius:20px;font-weight:700">Nayarit</span><span style="font-size:11px;background:#EAF3FB;color:#0D71BB;padding:3px 12px;border-radius:20px;font-weight:700">{{ETIQUETA}}</span><span style="font-size:11px;background:#FEF3C7;color:#B45309;padding:3px 12px;border-radius:20px;font-weight:700">● 2º lugar en el careo de Mitofsky (oct 2026)</span></div></div>
   </div>
   
@@ -1243,7 +1243,7 @@ body.nx-locked #nxLogin{display:flex}
   <div id="rsNoConnG" style="display:none">
     <div class="card" style="border-left:4px solid #F59E0B;background:#fffaf0;text-align:center;padding:30px">
       <div style="font-family:var(--disp);font-weight:800;font-size:15px;color:#B45309;margin-bottom:6px">🔌 <span id="rsNoConnName">Instagram</span> aún no está conectado</div>
-      <div style="font-size:12.5px;color:var(--txt);max-width:540px;margin:0 auto;line-height:1.6">Para Gustavo, en Metricool están vinculados <strong>Facebook e Instagram</strong>. En cuanto se conecte esta red, sus métricas aparecerán aquí. No mostramos cifras estimadas que no podamos sustentar.</div>
+      <div style="font-size:12.5px;color:var(--txt);max-width:540px;margin:0 auto;line-height:1.6">Para {{NOMBRE_CORTO}}, en Metricool están vinculados <strong>Facebook e Instagram</strong>. En cuanto se conecte esta red, sus métricas aparecerán aquí. No mostramos cifras estimadas que no podamos sustentar.</div>
     </div>
   </div>
 
@@ -1810,7 +1810,7 @@ function etZona(txt){let b=null;ET_MUNI.forEach(m=>{const x=String(txt||'').sear
 const ET_DOL=[
  ["Territorio indígena",/ind[ií]gena|wix[aá]rika|huichol|\bcoras?\b|n[aá]yeri|tepehuan|o'?dam|comuner/i],
  ["Inundaciones",/inunda|desbord|creciente|marejada|deslave|huracán|huracan|tormenta tropical|anegad|encharca/i],
- ["Inseguridad",/inseguridad|violencia|balace|bala[sz]|disparo|arma de fuego|homicid|asesin|ejecut|secuestr|desapareci|extorsi|\brob[oa]|robaron|asalt|delincu|cobro de piso|narco|c[aá]rtel|feminicid|levant[oa]/i],
+ ["Inseguridad",/inseguridad|violencia|balace|bala[sz]|disparo|arma de fuego|homicid|asesin|ejecut|secuestr|desaparec|extorsi|\brob[oa]|robaron|asalt|delincu|cobro de piso|narco|c[aá]rtel|feminicid|levant[oa]/i],
  ["Salud",/salud|hospital|cl[ií]nica|m[eé]dic|medicamento|imss|issste|dengue|enfermer|consultorio|ambulancia|vacuna/i],
  ["Agua y servicios",/\bagua\b|fuga|drenaje|alcantarill|alumbrado|apag[oó]n|sin luz|\bcfe\b|basura|recolecci|oromapas|siapa|sapa|tiradero|servicios? p[uú]blicos?/i],
  ["Caminos/aislamiento",/bache|carretera|camino|pavimen|puente|socav|transporte p[uú]blico|\bcami[oó]n(es)? urbano|calles? en mal|incomunicad|aislad/i],
@@ -2721,7 +2721,7 @@ function render(){
   var cpi=it?g/it:null, V=P.map(function(r){var o=sc(r);return o?nivel(o.s):null;}), nB=V.filter(function(x){return x==='Bueno';}).length, nC=V.filter(function(x){return x==='Bajo';}).length, nV=V.filter(Boolean).length;
   /* resumen en palabras */
   if($('ecoResumen'))$('ecoResumen').innerHTML=P.length?('En <b>'+etiqueta()+'</b> se invirtieron <b>'+mx(g)+'</b> en <b>'+P.length+' anuncios</b>. Se vieron <b>'+nf(vis)+' veces</b> y generaron <b>'+nf(it)+' interacciones</b>. '+
-    'Con un solo anuncio se llegó al menos al <b>'+pc(cob)+' de los usuarios en redes</b> de Nayarit (meta: '+Math.round(meta*100)+'%). '+
+    'Con un solo anuncio se llegó al menos al <b>'+pc(cob)+' de los usuarios en redes</b> de {{TERRITORIO}} (meta: '+Math.round(meta*100)+'%). '+
     (nV?'Por penetración y costo, <b style="color:#15803D">'+nB+' anuncios</b> tuvieron buen rendimiento y <b style="color:#DC2626">'+nC+'</b> bajo.':'')):'No hay pauta en el periodo seleccionado.';
   $('ecoKpis').innerHTML=
     '<div class="kpi eco-hero"><div class="kl">Invertido</div><div class="kv">'+mx(g)+'</div><div class="ks">'+P.length+' anuncios</div></div>'+
@@ -2738,7 +2738,7 @@ function render(){
     '<div class="eco-top" style="border-top:4px solid #DC2626"><h4 style="color:#DC2626">✕ Lo que peor funcionó</h4>'+worst.map(function(o,i){return item(o,i,'#DC2626');}).join('')+'</div>'+'<div style="grid-column:1/-1;font-size:11px;color:var(--txt-faint);margin-top:-2px">Calificación de 0 a 100: la mitad por penetración (qué parte de los usuarios en redes de su zona alcanzó) y la mitad por costo (cuánto más barato o caro fue que lo normal para su tipo de publicación), comparado con los demás anuncios del periodo. Solo anuncios con al menos $150 invertidos. Aquí aparecen solo los que se pueden medir en ambas cosas y cuya segmentación es consistente; los dirigidos a «D1–D5», «prioritaria» o sin zona no tienen universo digital asignado y en la lista se califican solo por costo.</div>'):'<div class="card" style="grid-column:1/-1;font-size:12px;color:var(--txt-faint)">No hay anuncios con suficiente inversión para comparar en este periodo.</div>';
   /* votantes */
   $('ecoLN').innerHTML='<div class="ct">Usuarios en redes alcanzados</div><div style="font-family:var(--disp);font-weight:900;font-size:38px;color:#0B2A45;line-height:1">'+pc(cob)+'</div>'+
-    '<div style="font-size:12px;color:var(--txt-faint);margin:6px 0 10px">al menos '+nf(mxA)+' de '+nf(LN)+' usuarios potenciales en redes en Nayarit</div>'+
+    '<div style="font-size:12px;color:var(--txt-faint);margin:6px 0 10px">al menos '+nf(mxA)+' de '+nf(LN)+' usuarios potenciales en redes en {{TERRITORIO}}</div>'+
     '<div style="position:relative;height:12px;background:#EEF2F6;border-radius:8px"><div style="height:100%;width:'+Math.min(100,cob*100)+'%;background:'+(cob>=meta?'#15803D':'#0D71BB')+';border-radius:8px"></div><div title="Meta" style="position:absolute;top:-4px;bottom:-4px;left:'+(meta*100)+'%;width:2px;background:#0B2A45"></div></div>'+
     '<div style="display:flex;justify-content:space-between;font-size:11px;color:var(--txt-faint);margin-top:6px"><span>0%</span><span><b style="color:#0B2A45">Meta '+Math.round(meta*100)+'%</b></span><span>100%</span></div>'+
     '<div style="font-size:12px;line-height:1.55;margin-top:12px;color:var(--txt)">'+(cob>=meta?'Se cumplió la meta de alcance.':'Faltan <b>'+pc(meta-cob)+'</b> para la meta (unas '+nf((meta-cob)*LN)+' personas).')+'</div>'+
@@ -2761,7 +2761,7 @@ var NARR=[['Contraste con adversarios',null],
   ['Seguridad y prevención',/seguridad|prevenci|protecci[oó]n civil/i],
   ['Familia y valores',/familia|esposa|valores|honest|lealtad|orgullo/i],
   ['Proyecto para Nayarit',/por nayarit|para nayarit|en grande|cambio|futuro|proyecto|2027|gobernar|transformar/i],
-  ['Imagen y trayectoria de Gustavo',/gustavo|ay[oó]n|faceta|historia|trayectoria|conoc/i]];
+  ['Imagen y trayectoria de {{NOMBRE_CORTO}}',/gustavo|ay[oó]n|faceta|historia|trayectoria|conoc/i]];
 function narrativa(r){if(tipoN(r.tipo)==='Contraste')return NARR[0][0];var c=String(r.copy||'');for(var i=1;i<NARR.length;i++)if(NARR[i][1].test(c))return NARR[i][0];return 'Otros mensajes';}
 function addD(iso,n){var d=new Date(iso+'T00:00:00');d.setDate(d.getDate()+n);return d.toISOString().slice(0,10);}
 function diasEntre(a,b){return Math.round((new Date(b+'T00:00:00')-new Date(a+'T00:00:00'))/864e5);}
@@ -2821,7 +2821,7 @@ function posicionamiento(){
   function avg(a){return a.reduce(function(s,x){return s+x.p;},0)/a.length;}
   var alto=pares.filter(function(x){return x.g>med;}), bajo=pares.filter(function(x){return x.g<=med;}), pa=avg(alto), pb=avg(bajo), d=pa-pb;
   var resp=Math.abs(d)<2?'<b>Casi igual.</b> ':d>0?'<b style="color:#15803D">Sí, ligeramente.</b> ':'<b style="color:#B45309">No se nota.</b> ';
-  $('ecoPosTxt').innerHTML=resp+'En las semanas con más inversión, el <b>'+pa.toFixed(0)+'%</b> de lo que se dijo de Gustavo fue positivo; en las semanas con menos inversión, el <b>'+pb.toFixed(0)+'%</b>. '+
+  $('ecoPosTxt').innerHTML=resp+'En las semanas con más inversión, el <b>'+pa.toFixed(0)+'%</b> de lo que se dijo de {{NOMBRE_CORTO}} fue positivo; en las semanas con menos inversión, el <b>'+pb.toFixed(0)+'%</b>. '+
     '<span style="color:var(--txt-faint)">Es una comparación entre semanas; otros hechos de cada semana también influyen.</span>';
 }
 function lista(P){
@@ -2919,7 +2919,7 @@ if(window.NxLive)NxLive.every(300,function(){loadEco(true);});
   function addDays(iso,n){var d=new Date(iso+'T00:00:00');d.setDate(d.getDate()+n);return d.toISOString().slice(0,10);}
   function cat(r){return String(r.c||'Sin categoría').trim().toUpperCase();}
 
-  /* Ubicación y decisión de cada tema, según el puesto de Gustavo */
+  /* Ubicación y decisión de cada tema, según el puesto de {{NOMBRE_CORTO}} */
   function preparar(r){
     var t=norm(r.t), best=null;
     MUNI.forEach(function(m){var x=t.search(m[0]);if(x>=0&&(!best||x<best.p))best={p:x,z:m[1],m:m[2]};});
@@ -2934,12 +2934,12 @@ if(window.NxLive)NxLive.every(300,function(){loadEco(true);});
     var a,m, lugar=r._comp?'comp':(r._z==='Nacional'||r._z==='Internacional')?'nac':'fuera';
     if(viol){ if(r._comp){a='atender';m='Hecho delicado en su municipio: solo respuesta institucional (protección civil, apoyo, coordinación), nunca como campaña.';}
               else{a='evitar';m='Hecho violento o tragedia fuera de su municipio: no asociar su imagen.';} }
-    else if(gus){ if(tipo==='pos'||tipo==='logro'){a='aprovechar';m='Menciona a Gustavo en positivo: compartir y agradecer.';}
-              else{a='atender';m='Menciona a Gustavo: responder con datos de su gestión, sin confrontar.';} }
+    else if(gus){ if(tipo==='pos'||tipo==='logro'){a='aprovechar';m='Menciona a {{NOMBRE_CORTO}} en positivo: compartir y agradecer.';}
+              else{a='atender';m='Menciona a {{NOMBRE_CORTO}}: responder con datos de su gestión, sin confrontar.';} }
     else if(lugar==='comp'){
       if(tipo==='logro'){a='aprovechar';m='Obra o programa en Compostela: presentarlo como resultado de su gobierno, con datos.';}
       else if(tipo==='pos'){a='aprovechar';m='Positivo en su municipio: compartirlo con orgullo de Compostela y cercanía con la gente.';}
-      else if(tipo==='prob'||tipo==='eco'){a='atender';m='Problema en Compostela: es responsabilidad directa de Gustavo; responder con la solución y la fecha.';}
+      else if(tipo==='prob'||tipo==='eco'){a='atender';m='Problema en Compostela: es responsabilidad directa de {{NOMBRE_CORTO}}; responder con la solución y la fecha.';}
       else if(tipo==='seg'){a='atender';m='Seguridad en Compostela: comunicar coordinación y prevención como autoridad.';}
       else if(tipo==='clima'){a='atender';m='Clima en Compostela: avisos de protección civil del Ayuntamiento.';}
       else {a='noentrar';m='Política o espectáculo en Compostela que no lo menciona: no responder.';}
@@ -2979,7 +2979,7 @@ if(window.NxLive)NxLive.every(300,function(){loadEco(true);});
       fila('Política entre terceros',chip('noentrar')+' Solo si lo mencionan.',chip('noentrar')+' No entrar; reforzar su propuesta.')+
       fila('Seguridad, violencia o tragedia',chip('atender')+' Solo respuesta institucional.',chip('evitar')+' No asociar su imagen.')+
       '</tbody></table></div>'+
-      '<div style="font-size:11px;line-height:1.5;color:#475569;margin-top:8px"><b>Siempre se atiende:</b> cualquier nota que mencione a Gustavo, sin importar la zona. <b>Cuidado legal:</b> los logros del Ayuntamiento se comunican como información de gobierno; en sus redes personales no deben usarse recursos ni la imagen institucional del Ayuntamiento para promoción personal (artículo 134 constitucional). Conviene validar con el área jurídica.</div>';
+      '<div style="font-size:11px;line-height:1.5;color:#475569;margin-top:8px"><b>Siempre se atiende:</b> cualquier nota que mencione a {{NOMBRE_CORTO}}, sin importar la zona. <b>Cuidado legal:</b> los logros del Ayuntamiento se comunican como información de gobierno; en sus redes personales no deben usarse recursos ni la imagen institucional del Ayuntamiento para promoción personal (artículo 134 constitucional). Conviene validar con el área jurídica.</div>';
   }
 
   function render(){
@@ -2987,7 +2987,7 @@ if(window.NxLive)NxLive.every(300,function(){loadEco(true);});
     var desde=addDays(hoy,-DIAS), PER=enPeriodo(desde,hoy), P=PER.filter(pasaZona), PREV=enPeriodo(addDays(desde,-DIAS),desde).filter(pasaZona);
     var c=contar(P), per=DIAS===1?'el '+fl(hoy):'los últimos '+DIAS+' días (al '+fl(hoy)+')';
     var top3=topCat(P,null,3).map(function(x){return guia(x.k).n.toLowerCase()+' ('+x.n+')';});
-    $('rdResumen').innerHTML=P.length?('En '+per+' el radar registró <b>'+P.length+' temas</b>. Lo que más se habla: <b>'+top3.join(', ')+'</b>. Según su puesto, a Gustavo le conviene '+
+    $('rdResumen').innerHTML=P.length?('En '+per+' el radar registró <b>'+P.length+' temas</b>. Lo que más se habla: <b>'+top3.join(', ')+'</b>. Según su puesto, a {{NOMBRE_CORTO}} le conviene '+
       '<b style="color:#15803D">aprovechar '+c.aprovechar+'</b> y <b style="color:#0D71BB">proponer sobre '+c.proponer+'</b>; hay <b style="color:#B45309">'+c.atender+' por atender como alcalde</b> en Compostela, '+
       '<b style="color:#64748B">'+c.noentrar+' en los que no conviene entrar</b> y <b style="color:#DC2626">'+c.evitar+' que debe evitar</b>.'):'No hay temas registrados en este periodo y zona.';
 
@@ -3018,7 +3018,7 @@ if(window.NxLive)NxLive.every(300,function(){loadEco(true);});
     var ap=orden(P.filter(function(r){return r._a==='aprovechar'||r._a==='proponer';})).slice(0,10);
     $('rdAprovechar').innerHTML=ap.length?ap.map(item).join(''):vacio('No hay temas para aprovechar o proponer en este periodo y zona.');
     var at=orden(P.filter(function(r){return r._a==='atender';})).slice(0,6);
-    $('rdAtender').innerHTML=at.length?at.map(item).join(''):vacio('Sin problemas de Compostela ni menciones a Gustavo por atender.');
+    $('rdAtender').innerHTML=at.length?at.map(item).join(''):vacio('Sin problemas de Compostela ni menciones a {{NOMBRE_CORTO}} por atender.');
     var ev=orden(P.filter(function(r){return r._a==='evitar';})).slice(0,6);
     $('rdRiesgos').innerHTML=ev.length?ev.map(item).join(''):vacio('Sin temas delicados en el periodo.');
 
@@ -3292,9 +3292,9 @@ if(window.NxLive)NxLive.every(300,function(){loadEco(true);});
     var listo=A.redes.hay||A.pauta.hay||A.medios.hay;
     if(!listo){$('rzAireRes').innerHTML='Cargando los datos de redes, pauta y medios…';$('rzAireK').innerHTML='';$('rzCanales').innerHTML='';return;}
     var pp=A.medios.n?A.medios.pos/A.medios.n:null, cpm=A.pauta.vis?A.pauta.gasto/A.pauta.vis*1000:null;
-    $('rzAireRes').innerHTML='En '+lbl+' (del '+fc(addD(R.a,1))+' al '+fc(R.b)+'), Gustavo sumó <b>'+ab(A.vis)+' impactos</b> en el aire y <b>'+ab(A.int)+' interacciones</b>. '+
+    $('rzAireRes').innerHTML='En '+lbl+' (del '+fc(addD(R.a,1))+' al '+fc(R.b)+'), {{NOMBRE_CORTO}} sumó <b>'+ab(A.vis)+' impactos</b> en el aire y <b>'+ab(A.int)+' interacciones</b>. '+
       (A.vis?'Por canal: redes propias <b>'+p1(A.redes.vis/A.vis)+'</b>, medios digitales (pauta) <b>'+p1(A.pauta.vis/A.vis)+'</b> y medios aliados <b>'+p1(A.aliados.vis/A.vis)+'</b> de los impactos'+(A.aliados.vis?'':' (sin informe de medios aliados en este periodo; el último es de '+(MLG[A.aliados.ult]||A.aliados.ult)+' de 2026)')+'. ':'')+
-      (A.pauta.min?'La pauta llegó al menos a <b>'+p1(A.pauta.min/LN)+' de los usuarios en redes</b> de Nayarit con una inversión de '+mx(A.pauta.gasto)+'. ':'')+
+      (A.pauta.min?'La pauta llegó al menos a <b>'+p1(A.pauta.min/LN)+' de los usuarios en redes</b> de {{TERRITORIO}} con una inversión de '+mx(A.pauta.gasto)+'. ':'')+
       (A.medios.n?'En medios hubo <b>'+nf(A.medios.n)+' menciones</b>, '+p1(pp)+' positivas y '+nf(A.medios.al)+' alertas.':'');
     $('rzAireK').innerHTML=
       k('Impactos totales',ab(A.vis),'visualizaciones en redes propias, medios digitales y medios aliados',fl(A.vis,B.vis,true),true)+
@@ -3368,7 +3368,7 @@ if(window.NxLive)NxLive.every(300,function(){loadEco(true);});
       if(!_ch){try{_ch=new Chart(el,{type:'bar',data:data,options:{indexAxis:'y',responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{x:{ticks:{font:{size:10},color:'#64748B'},grid:{color:'#F0F2F7'}},y:{ticks:{font:{size:11},color:'#334155'},grid:{display:false}}}}});}catch(e){}}}
     $('rivTono').innerHTML=ord.map(function(x){var p=Math.round(x.tono*100);return '<div class="tr2"><span class="tn2">'+esc(x.a.n)+'</span><span class="tv2" style="color:'+x.a.c+'">'+(x.n?p+'%':'—')+'</span><div class="tbw3"><div class="tb2" style="width:'+p+'%;background:'+x.a.c+'"></div></div></div>';}).join('');
     var g=S[0], lider=riv[0], masNeg=riv.filter(function(x){return x.n>=3&&x.tono>0;}).sort(function(a,b){return b.tono-a.tono;})[0];
-    $('rivTonoLect').innerHTML='<strong>Lectura:</strong> en los últimos 30 días el rival con más presencia en el radar es <strong>'+esc(lider.a.n)+'</strong> ('+lider.n+' notas); Gustavo aparece en '+g.n+' nota'+(g.n===1?'':'s')+(g.n?' con '+Math.round(g.tono*100)+'% negativas':'')+'.'+(masNeg?' El rival con cobertura más negativa es <strong>'+esc(masNeg.a.n)+'</strong> ('+Math.round(masNeg.tono*100)+'%).':'')+' El radar mide la conversación general de Nayarit, no solo la política.';
+    $('rivTonoLect').innerHTML='<strong>Lectura:</strong> en los últimos 30 días el rival con más presencia en el radar es <strong>'+esc(lider.a.n)+'</strong> ('+lider.n+' notas); {{NOMBRE_CORTO}} aparece en '+g.n+' nota'+(g.n===1?'':'s')+(g.n?' con '+Math.round(g.tono*100)+'% negativas':'')+'.'+(masNeg?' El rival con cobertura más negativa es <strong>'+esc(masNeg.a.n)+'</strong> ('+Math.round(masNeg.tono*100)+'%).':'')+' El radar mide la conversación general de Nayarit, no solo la política.';
     var N=[];riv.forEach(function(x){x.L.forEach(function(r){N.push({a:x.a,r:r});});});
     N.sort(function(a,b){return (b.r.tr?1:0)-(a.r.tr?1:0)||(String(b.r.f)>String(a.r.f)?1:-1);});
     var tb=$('rivNotas'); if(tb)tb.innerHTML=N.slice(0,10).map(function(o){var r=o.r,t=String(r.t||'').split('\n')[0];t=t.length>110?t.slice(0,107)+'…':t;var c=String(r.c||'');
@@ -3392,5 +3392,6 @@ if(window.NxLive)NxLive.every(300,function(){loadEco(true);});
   if(window.NxLive)NxLive.every(600,function(){load(true);});
 })();</script>
 
+{{EXTRA_JS}}
 </body>
 </html>
