@@ -1451,9 +1451,9 @@ body.nx-locked #nxLogin{display:flex}
   function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
   function render(){
     var L=window.NX_PP||[],PP=window.NX_PPP||[];
-    var nav=document.querySelector('.nx-pp-nav');if(nav)nav.style.display=((L.length||PP.length)&&document.body.getAttribute('data-rol')!=='operativo')?'':'none';
+    var nav=document.querySelector('.nx-pp-nav');if(nav)nav.style.display=(L.length&&document.body.getAttribute('data-rol')!=='operativo')?'':'none';
     if(!document.getElementById('ppK'))return;
-    if(!L.length&&!PP.length)return;
+    if(!L.length)return;
     var hoy=new Date().toISOString().slice(0,10),act=L.filter(function(r){return String(r.f||'')>=hoy;}).length;
     var hayG=L.some(function(r){return r.g!=null;}),g=L.reduce(function(a,r){return a+(+r.g||0);},0);
     var im=L.reduce(function(a,r){return a+(+r.im||0);},0),it=L.reduce(function(a,r){return a+(+r.in||0);},0),mx=L.reduce(function(a,r){return Math.max(a,+r.al||0);},0);
@@ -1464,9 +1464,6 @@ body.nx-locked #nxLogin{display:flex}
       '<div class="kpi"><div class="kl">Impresiones</div><div class="kv">'+nf(im)+'</div><div class="ks">veces que se mostraron</div></div>'+
       '<div class="kpi"><div class="kl">Interacciones</div><div class="kv">'+nf(it)+'</div><div class="ks">mayor alcance de una campaña: '+nf(mx)+'</div></div>';
     document.querySelectorAll('.pp-g').forEach(function(e){e.style.display=hayG?'':'none';});
-    var hayGP=PP.some(function(r){return r.g!=null;});
-    document.getElementById('ppP').innerHTML=PP.length?PP.map(function(r){var ok=/^https:\/\/(www\.)?(facebook|instagram)\.com\//.test(r.l||'');
-      return '<tr><td style="max-width:420px">'+(r.t?esc(r.t):'<span style="color:var(--txt-faint)">(sin texto)</span>')+'<div style="font-size:11px;color:var(--txt-faint)">'+(r.red==='instagram'?'Instagram':'Facebook')+'</div></td><td style="white-space:nowrap">'+fd(r.f)+'</td><td>'+nf(r.ip)+'</td><td>'+(r.al!=null?nf(r.al):'—')+'</td><td>'+(r.in!=null?nf(r.in):'—')+'</td>'+(hayGP?'<td>'+(+r.g?'$'+nf(r.g):'—')+'</td>':'<td class="pp-g" style="display:none"></td>')+'<td>'+(ok?'<a href="'+esc(r.l)+'" target="_blank" rel="noopener" style="color:#0D71BB;font-weight:700;text-decoration:none;white-space:nowrap">Ver publicación ↗</a>':'')+'</td></tr>';}).join(''):'<tr><td colspan="7" style="color:var(--txt-faint)">Sin publicaciones pautadas registradas.</td></tr>';
     document.getElementById('ppT').innerHTML=L.map(function(r){var on=String(r.f||'')>=hoy;
       return '<tr><td><b>'+esc(r.c)+'</b>'+(on?' <span style="font-size:10.5px;font-weight:700;color:#15803D">● activa</span>':'')+'<div style="font-size:11px;color:var(--txt-faint)">'+esc(r.z||'')+'</div></td><td style="white-space:nowrap">'+fd(r.i)+' – '+fd(r.f)+'</td><td>'+nf(r.al)+'</td><td>'+nf(r.im)+'</td><td>'+nf(r.in)+'</td>'+(hayG?'<td>$'+nf(r.g)+'</td><td>'+(+r.in?'$'+(r.g/r.in).toFixed(2):'—')+'</td>':'')+'</tr>';}).join('');
   }
@@ -1486,9 +1483,6 @@ body.nx-locked #nxLogin{display:flex}
   </div>
   <p style="font-size:12px;color:#475569;margin:0 0 12px">Esta pauta se paga desde sus propias cuentas y es distinta de la pauta en la red de páginas, que aparece en Medios digitales. Se actualiza cada hora desde Metricool.</p>
   <div class="g4" id="ppK" style="margin-bottom:14px"></div>
-  <div class="sec">Publicaciones pautadas</div>
-  <p style="font-size:11.5px;color:var(--txt-faint);margin:-4px 0 10px">Cada publicación de su página que recibió pauta, con el enlace para revisarla. Alcance e interacciones son totales de la publicación (orgánico y pagado).</p>
-  <div class="card" style="margin-bottom:16px"><div style="overflow-x:auto"><table class="tbl"><thead><tr><th>Publicación</th><th>Fecha</th><th>Impresiones pagadas</th><th>Alcance total</th><th>Interacciones</th><th class="pp-g">Inversión</th><th></th></tr></thead><tbody id="ppP"></tbody></table></div></div>
   <div class="sec">Campañas</div>
   <div class="card"><div style="overflow-x:auto"><table class="tbl"><thead><tr><th>Campaña</th><th>Fechas</th><th>Alcance</th><th>Impresiones</th><th>Interacciones</th><th class="pp-g">Inversión</th><th class="pp-g">Costo por interacción</th></tr></thead><tbody id="ppT"></tbody></table></div></div>
 </div>
