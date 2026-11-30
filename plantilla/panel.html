@@ -1277,6 +1277,13 @@ body.nx-locked #nxLogin{display:flex}
     <div class="sec">Semáforo estratégico · Redes</div>
     <div class="sem4" id="rsSemG"></div>
     <div class="ibox ig" id="rsLectG" style="margin-bottom:4px"></div>
+
+    <div id="ppSec" style="display:none">
+      <div class="sec">Pauta en sus propias cuentas · Meta Ads</div>
+      <p style="font-size:11.5px;color:var(--txt-faint);margin:-4px 0 10px">Campañas pagadas desde su propia página de Facebook e Instagram. Es distinta de la pauta en la red de páginas, que aparece en Medios digitales. Fuente: Metricool.</p>
+      <div class="g4" id="ppK" style="margin-bottom:12px"></div>
+      <div class="card"><div style="overflow-x:auto"><table class="tbl"><thead><tr><th>Campaña</th><th>Fechas</th><th>Alcance</th><th>Impresiones</th><th>Interacciones</th><th class="pp-g">Inversión</th></tr></thead><tbody id="ppT"></tbody></table></div></div>
+    </div>
   </div>
 
   <script>
@@ -1424,7 +1431,7 @@ body.nx-locked #nxLogin{display:flex}
           if(refresco&&txt===rsFirma)return; rsFirma=txt;
           var o; try{o=JSON.parse(txt)||{};}catch(e){o={};}
           var mo=v('rsMesSel'),wk=v('rsSemSel'),dy=v('rsDiaSel');
-          DIAS=Array.isArray(o.dias)?o.dias:[]; PAISES=Array.isArray(o.paises)?o.paises:[]; window.NX_REDES={dias:DIAS}; document.dispatchEvent(new Event('nx:datos'));
+          DIAS=Array.isArray(o.dias)?o.dias:[]; PAISES=Array.isArray(o.paises)?o.paises:[]; window.NX_REDES={dias:DIAS}; window.NX_PP=Array.isArray(o.pauta_propia)?o.pauta_propia:[]; document.dispatchEvent(new Event('nx:datos'));
           if(!DIAS.length){['rsMesSel','rsSemSel','rsDiaSel'].forEach(function(id){if($(id))$(id).innerHTML='<option>—</option>';});render(null);return;}
           fillMes();
           /* refresco: se conservan los filtros elegidos */
@@ -1438,6 +1445,31 @@ body.nx-locked #nxLogin{display:flex}
   })();
   </script>
 </div>
+<script>
+/* ===== Redes · pauta en sus propias cuentas (get_redes_diario → pauta_propia) ===== */
+(function(){
+  function nf(n){return Math.round(+n||0).toLocaleString('es-MX');}
+  function fd(s){if(!s)return '—';var p=String(s).slice(0,10).split('-');var M=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];return +p[2]+' '+M[+p[1]-1];}
+  function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  function render(){
+    var L=window.NX_PP||[],s=document.getElementById('ppSec');if(!s)return;
+    if(!L.length){s.style.display='none';return;} s.style.display='';
+    var hoy=new Date().toISOString().slice(0,10),act=L.filter(function(r){return String(r.f||'')>=hoy;}).length;
+    var hayG=L.some(function(r){return r.g!=null;}),g=L.reduce(function(a,r){return a+(+r.g||0);},0);
+    var im=L.reduce(function(a,r){return a+(+r.im||0);},0),it=L.reduce(function(a,r){return a+(+r.in||0);},0),mx=L.reduce(function(a,r){return Math.max(a,+r.al||0);},0);
+    document.getElementById('ppK').innerHTML=
+      '<div class="kpi"><div class="kl">Campañas</div><div class="kv">'+L.length+'</div><div class="ks">'+act+' activa'+(act===1?'':'s')+' hoy</div></div>'+
+      (hayG?'<div class="kpi"><div class="kl">Invertido</div><div class="kv">$'+nf(g)+'</div><div class="ks">en sus propias cuentas</div></div>':'')+
+      '<div class="kpi"><div class="kl">Impresiones</div><div class="kv">'+nf(im)+'</div><div class="ks">veces que se mostraron</div></div>'+
+      '<div class="kpi"><div class="kl">Interacciones</div><div class="kv">'+nf(it)+'</div><div class="ks">mayor alcance de una campaña: '+nf(mx)+'</div></div>';
+    document.querySelectorAll('.pp-g').forEach(function(e){e.style.display=hayG?'':'none';});
+    document.getElementById('ppT').innerHTML=L.map(function(r){var on=String(r.f||'')>=hoy;
+      return '<tr><td><b>'+esc(r.c)+'</b>'+(on?' <span style="font-size:10.5px;font-weight:700;color:#15803D">● activa</span>':'')+'<div style="font-size:11px;color:var(--txt-faint)">'+esc(r.z||'')+'</div></td><td style="white-space:nowrap">'+fd(r.i)+' – '+fd(r.f)+'</td><td>'+nf(r.al)+'</td><td>'+nf(r.im)+'</td><td>'+nf(r.in)+'</td>'+(hayG?'<td>$'+nf(r.g)+'</td>':'')+'</tr>';}).join('');
+  }
+  document.addEventListener('nx:datos',render);
+})();
+</script>
+
 <!-- ===== T8: ESCUCHA TERRITORIAL ===== -->
 <div id="t8" class="pnl">
  <div class="et">

@@ -47,8 +47,8 @@ def adaptar(t, cfg, carpeta):
 
     # ---------- Textos generales ----------
     t = _rep(t, '<span class="rz-chip">Nayarit</span>', '<span class="rz-chip">Compostela</span>')
-    t = _rep(t, "fuente: archivo «Pautas Mango Master», pestaña Nayarit", "fuente: Metricool, campañas de Meta Ads de Estefanía")
-    t = _rep(t, "archivo «Pautas Mango Master»,", "campañas de Meta Ads (Metricool),")
+    # Medios digitales = red de páginas (pestaña Nayarit), solo piezas que la mencionan
+    t = _rep(t, "fuente: archivo «Pautas Mango Master», pestaña Nayarit", "fuente: archivo «Pautas Mango Master», pestaña Nayarit · solo piezas que mencionan a Estefanía")
     # Medios aliados no aplica: se oculta y no suma al aire
     t = _rep(t, '{{EXTRA_JS}}', '<style>.ni[onclick*="\'t4\'"]{display:none!important}</style><script>window.MED_TOT={};</script>')
 
@@ -174,10 +174,10 @@ def adaptar(t, cfg, carpeta):
     t = _rep(t, "+'</b> y medios aliados <b>'+p1(A.aliados.vis/A.vis)+'</b> de los impactos'+(A.aliados.vis?'':' (sin informe de medios aliados en este periodo; el último es de '+(MLG[A.aliados.ult]||A.aliados.ult)+' de 2026)')+'. '",
              "+'</b> de los impactos. '")
     # cobertura: solo cuenta la pauta dirigida a Compostela (la estatal llega sobre todo fuera del municipio)
-    t = _rep(t, "mxA=P.reduce(function(m,r){return Math.max(m,+r.alcance||0);},0)", "mxA=P.filter(function(r){return r.zona!=='Estatal';}).reduce(function(m,r){return Math.max(m,+r.alcance||0);},0)")
-    t = _rep(t, "min:pa.reduce(function(m,r){return Math.max(m,+r.alcance||0);},0)", "min:pa.filter(function(r){return r.zona!=='Estatal';}).reduce(function(m,r){return Math.max(m,+r.alcance||0);},0)")
+    t = _rep(t, "mxA=P.reduce(function(m,r){return Math.max(m,+r.alcance||0);},0)", "mxA=P.filter(function(r){return /compostela/i.test(r.zona||'');}).reduce(function(m,r){return Math.max(m,+r.alcance||0);},0)")
+    t = _rep(t, "min:pa.reduce(function(m,r){return Math.max(m,+r.alcance||0);},0)", "min:pa.filter(function(r){return /compostela/i.test(r.zona||'');}).reduce(function(m,r){return Math.max(m,+r.alcance||0);},0)")
     t = _rep(t, "Usuarios: parte del universo digital de Nayarit (702,814 usuarios potenciales en redes) que vive en la zona. La pauta estatal se reparte en la misma proporción. No se incluyen anuncios «D1–D5», «prioritaria» o sin zona.",
-             "Universo digital de Compostela estimado en 48,160 usuarios en redes (misma proporción usuarios / lista nominal de Nayarit). La cobertura solo cuenta las campañas dirigidas a Compostela: las campañas «Estatal» llegan sobre todo a personas de otros municipios.")
+             "Universo digital de Compostela estimado en 48,160 usuarios en redes (misma proporción usuarios / lista nominal de Nayarit). La cobertura solo cuenta piezas dirigidas a Compostela; las piezas estatales o por distrito llegan sobre todo a otros municipios. La pauta en sus propias cuentas está en Redes sociales.")
     return t
 
 
